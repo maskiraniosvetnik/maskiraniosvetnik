@@ -10,4 +10,4 @@ just a funGuy from Serbia, into scripting and cybersecurity. i make small dumb s
 - **2025** Serbian CyberSecurity Challenge - 8th place in finals
 - **2025** Huntress CTF - 35th worldwide
 
-writeups coming soon. probably
+More writeups coming soon. probably
